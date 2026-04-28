@@ -27,6 +27,7 @@ function AnotherChild () {
     for(let i = 0; i < 1e9; i++){
       result += i
     }
+    console.log(result)
     return result
   }, [])
 
