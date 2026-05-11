@@ -1,4 +1,4 @@
-import React, { memo } from 'react'
+import  { memo } from 'react';
 
 const Child = ({ onClick }) => {
     console.log('Child rendered')
